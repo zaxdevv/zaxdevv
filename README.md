@@ -12,8 +12,11 @@
 
 - [Марта Берг](https://zaxdevv.github.io/marta-berg/) — открыть фотосерию и листать кадры.
 - [Northlight](https://zaxdevv.github.io/northlight/?view=sources&days=30&source=telegram#demo) — сравнить источники заявок.
+- [КАДР](https://zaxdevv.github.io/zaxdev-portfolio/cinema/) — выбрать сеанс, место и получить демобилет.
+- [Formlume](https://zaxdevv.github.io/zaxdev-portfolio/light/) — выбрать отделку светильника и собрать корзину.
 - [Утро](https://zaxdevv.github.io/utro-coffee/) — найти цену капучино, часы и маршрут.
 - [Форма](https://zaxdevv.github.io/forma-fitness/) — выбрать занятие и пройти демозапись.
+- [ШУМ](https://zaxdevv.github.io/shum-agency/otzvuk.html) — посмотреть афишу, программу и билет.
 
 ## Боты и инструменты
 
