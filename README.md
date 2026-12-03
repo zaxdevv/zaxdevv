@@ -8,17 +8,16 @@
 
 ## Сайты
 
-Пять концептов для вымышленных брендов:
+[Открыть портфолио](https://zaxdevv.github.io/zaxdev-portfolio/) — превью и код проектов. Сайты ниже — концепты на демоданных.
 
-- [Фотограф архитектуры](https://zaxdevv.github.io/marta-berg/)
-- [Кофейня](https://zaxdevv.github.io/utro-coffee/)
-- [Фитнес-клуб с расписанием](https://zaxdevv.github.io/forma-fitness/)
-- [Агентство](https://zaxdevv.github.io/shum-agency/)
-- [Лендинг SaaS](https://zaxdevv.github.io/northlight/)
-
-В [портфолио](https://zaxdevv.github.io/zaxdev-portfolio/) есть превью и ссылки на код каждого сайта.
+- [Марта Берг](https://zaxdevv.github.io/marta-berg/) — открыть фотосерию и листать кадры.
+- [Northlight](https://zaxdevv.github.io/northlight/?view=sources&days=30&source=telegram#demo) — сравнить источники заявок.
+- [Утро](https://zaxdevv.github.io/utro-coffee/) — найти цену капучино, часы и маршрут.
+- [Форма](https://zaxdevv.github.io/forma-fitness/) — выбрать занятие и пройти демозапись.
 
 ## Боты и инструменты
+
+[LeadMind CRM](https://github.com/zaxdevv/leadmind-crm) — демо CRM с историей обращений и помощником на базе знаний.
 
 [tg-shop-bot](https://github.com/zaxdevv/tg-shop-bot): магазин в Telegram с корзиной, заказами и демо-оплатой. Администратор получает уведомления и меняет статус заказа кнопкой.
 
@@ -28,4 +27,4 @@
 
 ## Связаться
 
-Telegram [@lev_backend](https://t.me/lev_backend), отвечаю с 10 до 22 по Москве.
+[Обсудить задачу на Kwork](https://kwork.ru/user/hmsusbusas) · Telegram [@lev_backend](https://t.me/lev_backend).
